@@ -1,0 +1,17 @@
+{
+  "name": "@jmjlabs/app-linkedin-carousel",
+  "version": "1.0.0",
+  "description": "Markdown-to-LinkedIn Document Carousel compiler & vector PDF/PNG slide studio generating crisp 1080x1350 (4:5) and 1080x1080 (1:1) editorial slides with native ISO 32000 PDF 1.4 multi-page binary export.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
